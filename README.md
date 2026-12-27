@@ -1,6 +1,6 @@
 ### Gustavo Schneiter — AI systems engineer
 
-I'm building **Human Guardrail**: developer infrastructure that makes AI coding agents cheaper to run and harder to ship mistakes with. TypeScript · Rust · Python. Open source, MIT/Apache-2.0.
+I build **HuGR**: developer infrastructure that makes AI coding agents cheaper to run and harder to ship mistakes with. TypeScript · Rust · Python. Open source, MIT/Apache-2.0.
 
 #### Start here
 
@@ -19,6 +19,7 @@ hugr-lean doctor
 
 #### Elsewhere
 
+- Human Guardrail: [humangr.com](https://humangr.com)
 - Portfolio & evidence: [gustavomhss.github.io](https://gustavomhss.github.io)
 - LinkedIn: [linkedin.com/in/gustavo-schneiter](https://www.linkedin.com/in/gustavo-schneiter)
 - Contact: helmold9@gmail.com

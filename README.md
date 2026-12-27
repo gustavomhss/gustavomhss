@@ -10,6 +10,10 @@ I build **HuGR**: developer infrastructure that makes AI coding agents cheaper t
 | [**HuGR Orchestra**](https://github.com/gustavomhss/hugr-orchestra) | Governed multi-agent coding harness: Maestro plans, specialists build, a *separate* reviewer checks, a human approves before merge | Desktop app (signed macOS builds) + CLI on npm · full relay log of every check |
 | [**HuGR Fabric**](https://github.com/gustavomhss/hugr-fabric) | Native Rust process/terminal runtime for TypeScript: never hangs on exit, stops the **whole process tree** on timeout/cancel | Shared conformance suite across Node/Bun/Deno · PTY on Linux/macOS/Windows |
 
+Watch it work (35 seconds) — 382-line report → 10-line summary, selective recall, original recovered byte-for-byte:
+
+![HuGR Lean demo](demo.gif)
+
 Try Lean in 60 seconds:
 
 ```sh
